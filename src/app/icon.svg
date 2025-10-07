@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<defs>
+		<radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+			<stop offset="0%" stop-color="#0b0724" />
+			<stop offset="100%" stop-color="#050314" />
+		</radialGradient>
+		<linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#9aa7ff" stop-opacity="0.9" />
+			<stop offset="45%" stop-color="#7f8aff" stop-opacity="0.75" />
+			<stop offset="100%" stop-color="#48c7ff" stop-opacity="0.9" />
+		</linearGradient>
+		<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+			<feGaussianBlur stdDeviation="2.8" result="blur" />
+			<feMerge>
+				<feMergeNode in="blur" />
+				<feMergeNode in="SourceGraphic" />
+			</feMerge>
+		</filter>
+	</defs>
+	<rect width="64" height="64" fill="url(#bgGradient)" />
+	<g filter="url(#glow)">
+		<path
+			d="M32 14c-10.16 0-18.4 5.84-18.4 13.04 0 7.2 8.24 13.04 18.4 13.04 10.16 0 18.4-5.84 18.4-13.04S42.16 14 32 14Zm0 20.96c-7.4 0-13.4-3.72-13.4-7.92S24.6 19.12 32 19.12c7.4 0 13.4 3.72 13.4 7.92S39.4 34.96 32 34.96Z"
+			fill="url(#ringGradient)"
+		/>
+		<path
+			d="M44.5 27.88c0 3.4-5.6 6.16-12.5 6.16S19.5 31.28 19.5 27.88c0-3.4 5.6-6.16 12.5-6.16s12.5 2.76 12.5 6.16Z"
+			fill="#c9ddff"
+			opacity="0.22"
+		/>
+	</g>
+</svg>
