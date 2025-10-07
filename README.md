@@ -47,6 +47,12 @@ This project presents a minimal reward portal that simulates cross-chain payouts
    ```
    Open [http://localhost:3000](http://localhost:3000) to interact with the dashboard.
 
+4. **Run the automated tests**
+   ```bash
+   npm run test
+   ```
+   Fast unit and component checks cover the API routes, claim-progress store, and the dashboard’s reward timeline toggle. Use `npm run test:watch` while iterating locally to re-run the suite on file changes.
+
 ## How the staking simulation behaves
 
 - **Stake entry**: Provide any Solana wallet address (base58 format) and a stake amount. Nothing is sent on-chain; the amount is recorded in an in-memory ledger to model participation. A checkbox in the UI requires acknowledging this simulation before the stake is accepted.
