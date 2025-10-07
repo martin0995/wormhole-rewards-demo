@@ -1,0 +1,32 @@
+{
+    "name": "demo-ts-sdk",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start"
+	},
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+	"dependencies": {
+		"@solana/web3.js": "^1.95.0",
+		"@wormhole-foundation/sdk": "^3.4.5",
+		"dotenv": "^17.2.1",
+		"next": "15.5.4",
+		"react": "19.2.0",
+		"react-dom": "19.2.0",
+		"swr": "^2.2.5",
+		"zod": "4.1.12"
+	},
+	"devDependencies": {
+		"@types/node": "24.7.0",
+		"@types/react": "19.2.2",
+		"@types/react-dom": "19.2.1",
+		"bs58": "^6.0.0",
+		"typescript": "^5.4.5"
+	}
+}
